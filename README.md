@@ -1,70 +1,31 @@
-# Getting Started with Create React App
+# aihubconsulting.ai
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+Website for AI HUB LLC: AI products, AI & IT consulting, PMO services & training, and the AI Creative Studio.
 
-## Available Scripts
+## Structure
 
-In the project directory, you can run:
+The site is plain, static HTML in `site/`, with no build step:
 
-### `npm start`
+| Page | File |
+|---|---|
+| Home (division mosaic, founder, stats) | `site/index.html` |
+| AI Products | `site/products.html` |
+| AI & IT Consulting Services | `site/consulting.html` |
+| PMO Services & Training | `site/pmo.html` |
+| AI Creative Studio | `site/studio.html` |
+| Contact (form + booking) | `site/contact.html` |
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+Images and the capability statement are in `site/assets/`. `site/CNAME` keeps the custom domain.
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+## Deploying
 
-### `npm test`
+Every push to `master` publishes `site/` to GitHub Pages through `.github/workflows/deploy.yml`.
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+## Contact form
 
-### `npm run build`
+The form posts to FormSubmit (formsubmit.co), which emails each inquiry to feria@aihubagents.com with a copy to feria.ai.hub@gmail.com. It includes a honeypot field and a captcha against spam, sends the visitor an automatic confirmation, and returns them to `contact.html?sent=1`, which shows a thank-you message. The first submission triggers a one-time activation email from FormSubmit that must be confirmed.
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+## To do
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
-
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
-
-### `npm run eject`
-
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
-
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
-
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
-
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+- Replace the `mailto:` booking links on the Contact page with the Google Calendar booking link(s).
+- Add certification logos once usage rules are verified.
