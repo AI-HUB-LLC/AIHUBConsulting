@@ -13,6 +13,8 @@
 <meta property="og:image" content="https://aihubconsulting.ai/assets/og-image.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#060B16">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+
 <link rel="icon" href="favicon.ico">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Space+Grotesk:wght@500;600;700&amp;family=Poppins:wght@600;700;800&amp;display=swap" rel="stylesheet">
@@ -47,7 +49,10 @@ input,select,textarea{font:inherit}
 @keyframes rise{0%{transform:translateY(0);opacity:0}20%{opacity:1}100%{transform:translateY(-160px);opacity:0}}
 @keyframes rot{to{transform:rotate(360deg)}}
 .ringA{animation:ringA 9s linear infinite}.ringB{animation:ringB 12s linear infinite}.ringC{animation:ringC 15s linear infinite}
-.pulse{animation:pulse 3.2s ease-in-out infinite}.grid{animation:gridmove 1.6s linear infinite}.rise{animation:rise 4s ease-in infinite}.rot{animation:rot 20s linear infinite}
+.pulse{animation:pulse 3.2s ease-in-out infinite}
+@keyframes oSpin{from{transform:rotateY(0)}to{transform:rotateY(360deg)}}.oSpin{animation:oSpin 44s linear infinite}@keyframes of0{from{transform:rotateY(-0deg) rotateX(24deg)}to{transform:rotateY(-360deg) rotateX(24deg)}}.of0{animation:of0 44s linear infinite}@keyframes of1{from{transform:rotateY(-36deg) rotateX(24deg)}to{transform:rotateY(-396deg) rotateX(24deg)}}.of1{animation:of1 44s linear infinite}@keyframes of2{from{transform:rotateY(-72deg) rotateX(24deg)}to{transform:rotateY(-432deg) rotateX(24deg)}}.of2{animation:of2 44s linear infinite}@keyframes of3{from{transform:rotateY(-108deg) rotateX(24deg)}to{transform:rotateY(-468deg) rotateX(24deg)}}.of3{animation:of3 44s linear infinite}@keyframes of4{from{transform:rotateY(-144deg) rotateX(24deg)}to{transform:rotateY(-504deg) rotateX(24deg)}}.of4{animation:of4 44s linear infinite}@keyframes of5{from{transform:rotateY(-180deg) rotateX(24deg)}to{transform:rotateY(-540deg) rotateX(24deg)}}.of5{animation:of5 44s linear infinite}@keyframes of6{from{transform:rotateY(-216deg) rotateX(24deg)}to{transform:rotateY(-576deg) rotateX(24deg)}}.of6{animation:of6 44s linear infinite}@keyframes of7{from{transform:rotateY(-252deg) rotateX(24deg)}to{transform:rotateY(-612deg) rotateX(24deg)}}.of7{animation:of7 44s linear infinite}@keyframes of8{from{transform:rotateY(-288deg) rotateX(24deg)}to{transform:rotateY(-648deg) rotateX(24deg)}}.of8{animation:of8 44s linear infinite}@keyframes of9{from{transform:rotateY(-324deg) rotateX(24deg)}to{transform:rotateY(-684deg) rotateX(24deg)}}.of9{animation:of9 44s linear infinite}
+.orbit-scene:hover .oSpin,.orbit-scene:hover .oface{animation-play-state:paused}@media (prefers-reduced-motion:reduce){.oSpin,.oface{animation:none!important}}
+.grid{animation:gridmove 1.6s linear infinite}.rise{animation:rise 4s ease-in infinite}.rot{animation:rot 20s linear infinite}
 @media (prefers-reduced-motion:reduce){.float,.spin3d,.plates,.eq span,.gloss::after,.twinkle,.ringA,.ringB,.ringC,.pulse,.grid,.rise,.rot{animation:none}}
 </style>
 <style>html{scroll-behavior:smooth}</style>
