@@ -9,7 +9,7 @@ Key facts:
 - Languages: services delivered in the language the client requests, including English, Spanish, French, German, Arabic, Turkish and Farsi.
 - Industries served: healthcare, oil and gas and energy, manufacturing, technology, startups, HR and finance, entertainment, government and the arts; in practice, any industry.
 - Business profile: woman-owned and woman-managed small business; SAM.gov registered
-- Founder & CEO: Feria Ghanbari, AI Program and Product Leader and PMO Architect. 15+ years in enterprise IT; set up five PMOs; managed 150+ projects and programs; owned program budgets of $100M+. Winner of the Government of Canada IM/IT Community Recognition Award (2011) for designing and launching a technology PMO. IBM Certified AI Product Manager; Project Management Professional (PMP).
+- Founder & CEO: Feria Ghanbari, AI Program and Product Leader and PMO Architect. 15+ years in enterprise IT; set up five PMOs (Library and Archives Canada, Natural Resources Canada, HPE Infrastructure & Operations, HPE Sales & Go-to-Market, and Flowserve Global IT); managed 150+ projects and programs; owned program budgets of $100M+. Winner of the Government of Canada IM/IT Community Recognition Award (2011) for designing and launching a technology PMO. IBM Certified AI Product Manager; Project Management Professional (PMP).
 - Contact: feria.ai.hub@gmail.com · https://aihubconsulting.ai/contact.html (free initial consultation)
 
 ## Services
