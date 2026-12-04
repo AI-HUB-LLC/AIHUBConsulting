@@ -99,7 +99,7 @@ input,select,textarea{font:inherit}
 <label style="flex: 1 1 180px; display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 500">Work email<input type="email" name="email" required autocomplete="email" style="background: #060B16; color: #F2F5F7; border: 1px solid #1B2638; border-radius: 12px; padding: 13px 14px"></label>
 </div>
 <label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 500">Organization<input type="text" name="organization" autocomplete="organization" style="background: #060B16; color: #F2F5F7; border: 1px solid #1B2638; border-radius: 12px; padding: 13px 14px"></label>
-<label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 500">I'm interested in<select name="interest" style="background: #060B16; color: #F2F5F7; border: 1px solid #1B2638; border-radius: 12px; padding: 13px 14px"><option>AI Products</option><option>AI &amp; IT Consulting Services</option><option>PMO Services</option><option>Project Manager or Scrum Master training</option><option>AI Creative Studio</option><option>Partnership</option><option>Something else</option></select></label>
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 500">I'm interested in<select name="interest" style="background: #060B16; color: #F2F5F7; border: 1px solid #1B2638; border-radius: 12px; padding: 13px 14px"><option>AI Products</option><option>AI &amp; IT Consulting Services</option><option>PMO Services</option><option>Project Manager or Scrum Master training</option><option>AI Creative Studio</option><option>Partnership</option><option>Investment</option><option>Personalized song</option><option>Something else</option></select></label>
 <label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 500">Message<textarea name="message" rows="5" required style="background: #060B16; color: #F2F5F7; border: 1px solid #1B2638; border-radius: 12px; padding: 13px 14px; resize: vertical"></textarea></label>
 <label style="display: flex; gap: 10px; align-items: flex-start; font-size: 14px; color: #9AA8B8; line-height: 1.5"><input type="checkbox" name="consent" value="yes" required style="margin-top: 3px; width: 18px; height: 18px">I agree that AI HUB may contact me about this inquiry.</label>
 <button type="submit" style="align-self: flex-start; background: #34D399; color: #04281B; border: 0; padding: 15px 26px; border-radius: 999px; font-weight: 600; font-size: 16px; cursor: pointer">Send message</button>
@@ -111,7 +111,8 @@ input,select,textarea{font:inherit}
 <p style="color: #9AA8B8; line-height: 1.6">We'll reply within two business days.</p>
 <a href="contact.html" style="align-self: flex-start; color: #34D399; border: 1px solid #1B2638; padding: 12px 20px; border-radius: 999px; font-weight: 600">Send another message</a>
 </div>
-<script>if(/[?&]sent=1/.test(location.search)){document.getElementById('contactForm').hidden=true;var t=document.getElementById('thanks');t.hidden=false;t.style.display='flex';}</script>
+<script>(function(){var m=/[?&]interest=([^&]+)/.exec(location.search);if(m){var v=decodeURIComponent(m[1].replace(/[+]/g,' '));var sel=document.querySelector('#contactForm select[name=interest]');if(sel){for(var i=0;i<sel.options.length;i++){if(sel.options[i].text===v){sel.selectedIndex=i;}}}}})();
+if(/[?&]sent=1/.test(location.search)){document.getElementById('contactForm').style.display='none';var t=document.getElementById('thanks');t.hidden=false;t.style.display='flex';}</script>
 </div>
 </section>
 <footer style="border-top: 1px solid #1B2638">
